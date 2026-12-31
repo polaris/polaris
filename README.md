@@ -18,7 +18,7 @@ I have more than 25 years of experience writing C++, mostly for audio products: 
 
 | Project | What it is |
 |---|---|
-| [bbb-aes67-lab](https://github.com/polaris/bbb-aes67-lab/tree/aes67) | AES67 stack in C++17 for embedded Linux on a BeagleBone Black (Yocto), work in progress. Receives, sends and plays AES67 streams and interoperates with Dante devices in AES67 mode. PTP with hardware timestamps, synchronised to a Dante AVIO at 20–50 ns RMS offset. The portable core uses no OS headers and allocates no memory in the packet path |
+| [bbb-aes67-lab](https://github.com/polaris/bbb-aes67-lab) | AES67 stack in C++17 for embedded Linux on a BeagleBone Black (Yocto), work in progress. Receives, sends and plays AES67 streams and interoperates with Dante devices in AES67 mode. PTP with hardware timestamps, synchronised to a Dante AVIO at 20–50 ns RMS offset. The portable core uses no OS headers and allocates no memory in the packet path |
 | [vergil](https://github.com/polaris/vergil) | Low-latency audio streaming over LAN multicast in C++20. Receivers synchronise to the sender's clock without dedicated hardware and compensate for drift with DLL filters and adaptive resampling. Runs on Linux, macOS and Windows |
 
 **Distributed systems and networking**
